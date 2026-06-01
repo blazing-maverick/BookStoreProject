@@ -1,0 +1,281 @@
+21-May-2026 08:42:38.540 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Server version name:   Apache Tomcat/10.1.18
+21-May-2026 08:42:38.577 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Server built:          Jan 5 2024 14:39:40 UTC
+21-May-2026 08:42:38.578 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Server version number: 10.1.18.0
+21-May-2026 08:42:38.578 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log OS Name:               Linux
+21-May-2026 08:42:38.578 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log OS Version:            6.8.0-1044-azure
+21-May-2026 08:42:38.579 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Architecture:          amd64
+21-May-2026 08:42:38.580 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Java Home:             /usr/local/sdkman/candidates/java/25.0.2-ms
+21-May-2026 08:42:38.580 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log JVM Version:           25.0.2+10-LTS
+21-May-2026 08:42:38.580 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log JVM Vendor:            Microsoft
+21-May-2026 08:42:38.580 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log CATALINA_BASE:         /workspaces/BookStoreProject/apache-tomcat-10.1.18
+21-May-2026 08:42:38.581 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log CATALINA_HOME:         /workspaces/BookStoreProject/apache-tomcat-10.1.18
+21-May-2026 08:42:38.840 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Djava.util.logging.config.file=/workspaces/BookStoreProject/apache-tomcat-10.1.18/conf/logging.properties
+21-May-2026 08:42:38.840 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Djava.util.logging.manager=org.apache.juli.ClassLoaderLogManager
+21-May-2026 08:42:38.841 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Djdk.tls.ephemeralDHKeySize=2048
+21-May-2026 08:42:38.841 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Djava.protocol.handler.pkgs=org.apache.catalina.webresources
+21-May-2026 08:42:38.841 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Dorg.apache.catalina.security.SecurityListener.UMASK=0027
+21-May-2026 08:42:38.841 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.base/java.lang=ALL-UNNAMED
+21-May-2026 08:42:38.849 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.base/java.io=ALL-UNNAMED
+21-May-2026 08:42:38.849 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.base/java.util=ALL-UNNAMED
+21-May-2026 08:42:38.850 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.base/java.util.concurrent=ALL-UNNAMED
+21-May-2026 08:42:38.850 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.rmi/sun.rmi.transport=ALL-UNNAMED
+21-May-2026 08:42:38.851 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Dcatalina.base=/workspaces/BookStoreProject/apache-tomcat-10.1.18
+21-May-2026 08:42:38.851 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Dcatalina.home=/workspaces/BookStoreProject/apache-tomcat-10.1.18
+21-May-2026 08:42:38.851 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Djava.io.tmpdir=/workspaces/BookStoreProject/apache-tomcat-10.1.18/temp
+21-May-2026 08:42:38.855 INFO [main] org.apache.catalina.core.AprLifecycleListener.lifecycleEvent The Apache Tomcat Native library which allows using OpenSSL was not found on the java.library.path: [/usr/java/packages/lib:/usr/lib64:/lib64:/lib:/usr/lib]
+21-May-2026 08:42:39.499 INFO [main] org.apache.coyote.AbstractProtocol.init Initializing ProtocolHandler ["http-nio-8080"]
+21-May-2026 08:42:39.738 INFO [main] org.apache.catalina.startup.Catalina.load Server initialization in [2232] milliseconds
+21-May-2026 08:42:39.803 INFO [main] org.apache.catalina.core.StandardService.startInternal Starting service [Catalina]
+21-May-2026 08:42:39.804 INFO [main] org.apache.catalina.core.StandardEngine.startInternal Starting Servlet engine: [Apache Tomcat/10.1.18]
+21-May-2026 08:42:39.817 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deploying web application directory [/workspaces/BookStoreProject/apache-tomcat-10.1.18/webapps/ROOT]
+21-May-2026 08:42:41.905 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deployment of web application directory [/workspaces/BookStoreProject/apache-tomcat-10.1.18/webapps/ROOT] has finished in [2,069] ms
+21-May-2026 08:42:41.908 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deploying web application directory [/workspaces/BookStoreProject/apache-tomcat-10.1.18/webapps/host-manager]
+21-May-2026 08:42:42.102 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deployment of web application directory [/workspaces/BookStoreProject/apache-tomcat-10.1.18/webapps/host-manager] has finished in [194] ms
+21-May-2026 08:42:42.103 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deploying web application directory [/workspaces/BookStoreProject/apache-tomcat-10.1.18/webapps/examples]
+21-May-2026 08:42:42.778 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deployment of web application directory [/workspaces/BookStoreProject/apache-tomcat-10.1.18/webapps/examples] has finished in [675] ms
+21-May-2026 08:42:42.779 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deploying web application directory [/workspaces/BookStoreProject/apache-tomcat-10.1.18/webapps/docs]
+21-May-2026 08:42:42.799 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deployment of web application directory [/workspaces/BookStoreProject/apache-tomcat-10.1.18/webapps/docs] has finished in [20] ms
+21-May-2026 08:42:42.800 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deploying web application directory [/workspaces/BookStoreProject/apache-tomcat-10.1.18/webapps/manager]
+21-May-2026 08:42:42.821 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deployment of web application directory [/workspaces/BookStoreProject/apache-tomcat-10.1.18/webapps/manager] has finished in [21] ms
+21-May-2026 08:42:42.824 INFO [main] org.apache.coyote.AbstractProtocol.start Starting ProtocolHandler ["http-nio-8080"]
+21-May-2026 08:42:42.841 INFO [main] org.apache.catalina.startup.Catalina.start Server startup in [3098] milliseconds
+21-May-2026 08:44:12.852 INFO [Catalina-utility-1] org.apache.catalina.startup.HostConfig.deployDirectory Deploying web application directory [/workspaces/BookStoreProject/apache-tomcat-10.1.18/webapps/BookStore]
+21-May-2026 08:44:12.911 INFO [Catalina-utility-1] org.apache.catalina.startup.HostConfig.deployDirectory Deployment of web application directory [/workspaces/BookStoreProject/apache-tomcat-10.1.18/webapps/BookStore] has finished in [60] ms
+21-May-2026 08:49:22.964 INFO [Catalina-utility-1] org.apache.catalina.startup.HostConfig.reload Reloading context [/BookStore]
+21-May-2026 08:49:22.965 INFO [Catalina-utility-1] org.apache.catalina.core.StandardContext.reload Reloading Context with name [/BookStore] has started
+21-May-2026 08:49:23.076 SEVERE [Catalina-utility-1] org.apache.tomcat.util.digester.Digester.fatalError Parse fatal error at line [1] column [1]
+	org.xml.sax.SAXParseException; systemId: file:/workspaces/BookStoreProject/apache-tomcat-10.1.18/webapps/BookStore/WEB-INF/web.xml; lineNumber: 1; columnNumber: 1; Premature end of file.
+		at java.xml/com.sun.org.apache.xerces.internal.util.ErrorHandlerWrapper.createSAXParseException(ErrorHandlerWrapper.java:204)
+		at java.xml/com.sun.org.apache.xerces.internal.util.ErrorHandlerWrapper.fatalError(ErrorHandlerWrapper.java:178)
+		at java.xml/com.sun.org.apache.xerces.internal.impl.XMLErrorReporter.reportError(XMLErrorReporter.java:400)
+		at java.xml/com.sun.org.apache.xerces.internal.impl.XMLErrorReporter.reportError(XMLErrorReporter.java:327)
+		at java.xml/com.sun.org.apache.xerces.internal.impl.XMLScanner.reportFatalError(XMLScanner.java:1465)
+		at java.xml/com.sun.org.apache.xerces.internal.impl.XMLDocumentScannerImpl$PrologDriver.next(XMLDocumentScannerImpl.java:1043)
+		at java.xml/com.sun.org.apache.xerces.internal.impl.XMLDocumentScannerImpl.next(XMLDocumentScannerImpl.java:635)
+		at java.xml/com.sun.org.apache.xerces.internal.impl.XMLDocumentFragmentScannerImpl.scanDocument(XMLDocumentFragmentScannerImpl.java:551)
+		at java.xml/com.sun.org.apache.xerces.internal.parsers.XML11Configuration.parse(XML11Configuration.java:890)
+		at java.xml/com.sun.org.apache.xerces.internal.parsers.XML11Configuration.parse(XML11Configuration.java:826)
+		at java.xml/com.sun.org.apache.xerces.internal.parsers.XMLParser.parse(XMLParser.java:137)
+		at java.xml/com.sun.org.apache.xerces.internal.parsers.AbstractSAXParser.parse(AbstractSAXParser.java:1225)
+		at java.xml/com.sun.org.apache.xerces.internal.jaxp.SAXParserImpl$JAXPSAXParser.parse(SAXParserImpl.java:629)
+		at org.apache.tomcat.util.digester.Digester.parse(Digester.java:1522)
+		at org.apache.tomcat.util.descriptor.web.WebXmlParser.parseWebXml(WebXmlParser.java:119)
+		at org.apache.catalina.startup.ContextConfig.webConfig(ContextConfig.java:1282)
+		at org.apache.catalina.startup.ContextConfig.configureStart(ContextConfig.java:991)
+		at org.apache.catalina.startup.ContextConfig.lifecycleEvent(ContextConfig.java:304)
+		at org.apache.catalina.util.LifecycleBase.fireLifecycleEvent(LifecycleBase.java:114)
+		at org.apache.catalina.core.StandardContext.startInternal(StandardContext.java:4782)
+		at org.apache.catalina.util.LifecycleBase.start(LifecycleBase.java:171)
+		at org.apache.catalina.core.StandardContext.reload(StandardContext.java:3562)
+		at org.apache.catalina.startup.HostConfig.reload(HostConfig.java:1486)
+		at org.apache.catalina.startup.HostConfig.checkResources(HostConfig.java:1458)
+		at org.apache.catalina.startup.HostConfig.check(HostConfig.java:1697)
+		at org.apache.catalina.startup.HostConfig.lifecycleEvent(HostConfig.java:305)
+		at org.apache.catalina.util.LifecycleBase.fireLifecycleEvent(LifecycleBase.java:114)
+		at org.apache.catalina.core.ContainerBase.backgroundProcess(ContainerBase.java:1098)
+		at org.apache.catalina.core.ContainerBase$ContainerBackgroundProcessor.processChildren(ContainerBase.java:1301)
+		at org.apache.catalina.core.ContainerBase$ContainerBackgroundProcessor.processChildren(ContainerBase.java:1305)
+		at org.apache.catalina.core.ContainerBase$ContainerBackgroundProcessor.run(ContainerBase.java:1283)
+		at java.base/java.util.concurrent.Executors$RunnableAdapter.call(Executors.java:545)
+		at java.base/java.util.concurrent.FutureTask.runAndReset(FutureTask.java:369)
+		at java.base/java.util.concurrent.ScheduledThreadPoolExecutor$ScheduledFutureTask.run(ScheduledThreadPoolExecutor.java:310)
+		at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1090)
+		at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:614)
+		at org.apache.tomcat.util.threads.TaskThread$WrappingRunnable.run(TaskThread.java:61)
+		at java.base/java.lang.Thread.run(Thread.java:1474)
+21-May-2026 08:49:23.078 SEVERE [Catalina-utility-1] org.apache.tomcat.util.descriptor.web.WebXmlParser.parseWebXml Parse error in application web.xml file at [file:/workspaces/BookStoreProject/apache-tomcat-10.1.18/webapps/BookStore/WEB-INF/web.xml]
+	org.xml.sax.SAXParseException; systemId: file:/workspaces/BookStoreProject/apache-tomcat-10.1.18/webapps/BookStore/WEB-INF/web.xml; lineNumber: 1; columnNumber: 1; Premature end of file.
+		at java.xml/com.sun.org.apache.xerces.internal.util.ErrorHandlerWrapper.createSAXParseException(ErrorHandlerWrapper.java:204)
+		at java.xml/com.sun.org.apache.xerces.internal.util.ErrorHandlerWrapper.fatalError(ErrorHandlerWrapper.java:178)
+		at java.xml/com.sun.org.apache.xerces.internal.impl.XMLErrorReporter.reportError(XMLErrorReporter.java:400)
+		at java.xml/com.sun.org.apache.xerces.internal.impl.XMLErrorReporter.reportError(XMLErrorReporter.java:327)
+		at java.xml/com.sun.org.apache.xerces.internal.impl.XMLScanner.reportFatalError(XMLScanner.java:1465)
+		at java.xml/com.sun.org.apache.xerces.internal.impl.XMLDocumentScannerImpl$PrologDriver.next(XMLDocumentScannerImpl.java:1043)
+		at java.xml/com.sun.org.apache.xerces.internal.impl.XMLDocumentScannerImpl.next(XMLDocumentScannerImpl.java:635)
+		at java.xml/com.sun.org.apache.xerces.internal.impl.XMLDocumentFragmentScannerImpl.scanDocument(XMLDocumentFragmentScannerImpl.java:551)
+		at java.xml/com.sun.org.apache.xerces.internal.parsers.XML11Configuration.parse(XML11Configuration.java:890)
+		at java.xml/com.sun.org.apache.xerces.internal.parsers.XML11Configuration.parse(XML11Configuration.java:826)
+		at java.xml/com.sun.org.apache.xerces.internal.parsers.XMLParser.parse(XMLParser.java:137)
+		at java.xml/com.sun.org.apache.xerces.internal.parsers.AbstractSAXParser.parse(AbstractSAXParser.java:1225)
+		at java.xml/com.sun.org.apache.xerces.internal.jaxp.SAXParserImpl$JAXPSAXParser.parse(SAXParserImpl.java:629)
+		at org.apache.tomcat.util.digester.Digester.parse(Digester.java:1522)
+		at org.apache.tomcat.util.descriptor.web.WebXmlParser.parseWebXml(WebXmlParser.java:119)
+		at org.apache.catalina.startup.ContextConfig.webConfig(ContextConfig.java:1282)
+		at org.apache.catalina.startup.ContextConfig.configureStart(ContextConfig.java:991)
+		at org.apache.catalina.startup.ContextConfig.lifecycleEvent(ContextConfig.java:304)
+		at org.apache.catalina.util.LifecycleBase.fireLifecycleEvent(LifecycleBase.java:114)
+		at org.apache.catalina.core.StandardContext.startInternal(StandardContext.java:4782)
+		at org.apache.catalina.util.LifecycleBase.start(LifecycleBase.java:171)
+		at org.apache.catalina.core.StandardContext.reload(StandardContext.java:3562)
+		at org.apache.catalina.startup.HostConfig.reload(HostConfig.java:1486)
+		at org.apache.catalina.startup.HostConfig.checkResources(HostConfig.java:1458)
+		at org.apache.catalina.startup.HostConfig.check(HostConfig.java:1697)
+		at org.apache.catalina.startup.HostConfig.lifecycleEvent(HostConfig.java:305)
+		at org.apache.catalina.util.LifecycleBase.fireLifecycleEvent(LifecycleBase.java:114)
+		at org.apache.catalina.core.ContainerBase.backgroundProcess(ContainerBase.java:1098)
+		at org.apache.catalina.core.ContainerBase$ContainerBackgroundProcessor.processChildren(ContainerBase.java:1301)
+		at org.apache.catalina.core.ContainerBase$ContainerBackgroundProcessor.processChildren(ContainerBase.java:1305)
+		at org.apache.catalina.core.ContainerBase$ContainerBackgroundProcessor.run(ContainerBase.java:1283)
+		at java.base/java.util.concurrent.Executors$RunnableAdapter.call(Executors.java:545)
+		at java.base/java.util.concurrent.FutureTask.runAndReset(FutureTask.java:369)
+		at java.base/java.util.concurrent.ScheduledThreadPoolExecutor$ScheduledFutureTask.run(ScheduledThreadPoolExecutor.java:310)
+		at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1090)
+		at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:614)
+		at org.apache.tomcat.util.threads.TaskThread$WrappingRunnable.run(TaskThread.java:61)
+		at java.base/java.lang.Thread.run(Thread.java:1474)
+21-May-2026 08:49:23.079 SEVERE [Catalina-utility-1] org.apache.tomcat.util.descriptor.web.WebXmlParser.parseWebXml Occurred at line [1] column [1]
+21-May-2026 08:49:23.081 SEVERE [Catalina-utility-1] org.apache.catalina.startup.ContextConfig.configureStart Marking this application unavailable due to previous error(s)
+21-May-2026 08:49:23.082 SEVERE [Catalina-utility-1] org.apache.catalina.core.StandardContext.startInternal One or more components marked the context as not correctly configured
+21-May-2026 08:49:23.083 SEVERE [Catalina-utility-1] org.apache.catalina.core.StandardContext.startInternal Context [/BookStore] startup failed due to previous errors
+21-May-2026 08:49:23.085 INFO [Catalina-utility-1] org.apache.catalina.core.StandardContext.reload Reloading Context with name [/BookStore] is completed
+21-May-2026 08:54:03.129 INFO [Catalina-utility-2] org.apache.catalina.startup.HostConfig.reload Reloading context [/BookStore]
+21-May-2026 09:17:13.320 INFO [Catalina-utility-1] org.apache.catalina.startup.HostConfig.reload Reloading context [/BookStore]
+21-May-2026 09:17:13.320 INFO [Catalina-utility-1] org.apache.catalina.core.StandardContext.reload Reloading Context with name [/BookStore] has started
+21-May-2026 09:17:13.335 INFO [Catalina-utility-1] org.apache.catalina.core.StandardContext.reload Reloading Context with name [/BookStore] is completed
+21-May-2026 09:23:13.378 INFO [Catalina-utility-1] org.apache.catalina.startup.HostConfig.reload Reloading context [/BookStore]
+21-May-2026 09:23:13.380 INFO [Catalina-utility-1] org.apache.catalina.core.StandardContext.reload Reloading Context with name [/BookStore] has started
+21-May-2026 09:23:13.421 INFO [Catalina-utility-1] org.apache.catalina.core.StandardContext.reload Reloading Context with name [/BookStore] is completed
+21-May-2026 09:25:37.183 INFO [main] org.apache.catalina.core.StandardServer.await A valid shutdown command was received via the shutdown port. Stopping the Server instance.
+21-May-2026 09:25:37.184 INFO [main] org.apache.coyote.AbstractProtocol.pause Pausing ProtocolHandler ["http-nio-8080"]
+21-May-2026 09:25:37.192 INFO [main] org.apache.catalina.core.StandardService.stopInternal Stopping service [Catalina]
+21-May-2026 09:25:37.239 INFO [main] org.apache.coyote.AbstractProtocol.stop Stopping ProtocolHandler ["http-nio-8080"]
+21-May-2026 09:25:37.246 INFO [main] org.apache.coyote.AbstractProtocol.destroy Destroying ProtocolHandler ["http-nio-8080"]
+21-May-2026 09:25:45.905 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Server version name:   Apache Tomcat/10.1.18
+21-May-2026 09:25:45.910 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Server built:          Jan 5 2024 14:39:40 UTC
+21-May-2026 09:25:45.911 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Server version number: 10.1.18.0
+21-May-2026 09:25:45.911 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log OS Name:               Linux
+21-May-2026 09:25:45.911 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log OS Version:            6.8.0-1044-azure
+21-May-2026 09:25:45.911 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Architecture:          amd64
+21-May-2026 09:25:45.911 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Java Home:             /usr/local/sdkman/candidates/java/25.0.2-ms
+21-May-2026 09:25:45.911 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log JVM Version:           25.0.2+10-LTS
+21-May-2026 09:25:45.911 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log JVM Vendor:            Microsoft
+21-May-2026 09:25:45.912 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log CATALINA_BASE:         /workspaces/BookStoreProject/apache-tomcat-10.1.18
+21-May-2026 09:25:45.912 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log CATALINA_HOME:         /workspaces/BookStoreProject/apache-tomcat-10.1.18
+21-May-2026 09:25:45.924 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Djava.util.logging.config.file=/workspaces/BookStoreProject/apache-tomcat-10.1.18/conf/logging.properties
+21-May-2026 09:25:45.925 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Djava.util.logging.manager=org.apache.juli.ClassLoaderLogManager
+21-May-2026 09:25:45.931 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Djdk.tls.ephemeralDHKeySize=2048
+21-May-2026 09:25:45.932 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Djava.protocol.handler.pkgs=org.apache.catalina.webresources
+21-May-2026 09:25:45.932 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Dorg.apache.catalina.security.SecurityListener.UMASK=0027
+21-May-2026 09:25:45.932 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.base/java.lang=ALL-UNNAMED
+21-May-2026 09:25:45.932 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.base/java.io=ALL-UNNAMED
+21-May-2026 09:25:45.932 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.base/java.util=ALL-UNNAMED
+21-May-2026 09:25:45.932 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.base/java.util.concurrent=ALL-UNNAMED
+21-May-2026 09:25:45.932 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.rmi/sun.rmi.transport=ALL-UNNAMED
+21-May-2026 09:25:45.932 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Dcatalina.base=/workspaces/BookStoreProject/apache-tomcat-10.1.18
+21-May-2026 09:25:45.933 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Dcatalina.home=/workspaces/BookStoreProject/apache-tomcat-10.1.18
+21-May-2026 09:25:45.933 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Djava.io.tmpdir=/workspaces/BookStoreProject/apache-tomcat-10.1.18/temp
+21-May-2026 09:25:45.937 INFO [main] org.apache.catalina.core.AprLifecycleListener.lifecycleEvent The Apache Tomcat Native library which allows using OpenSSL was not found on the java.library.path: [/usr/java/packages/lib:/usr/lib64:/lib64:/lib:/usr/lib]
+21-May-2026 09:25:46.440 INFO [main] org.apache.coyote.AbstractProtocol.init Initializing ProtocolHandler ["http-nio-8080"]
+21-May-2026 09:25:46.480 INFO [main] org.apache.catalina.startup.Catalina.load Server initialization in [782] milliseconds
+21-May-2026 09:25:46.534 INFO [main] org.apache.catalina.core.StandardService.startInternal Starting service [Catalina]
+21-May-2026 09:25:46.535 INFO [main] org.apache.catalina.core.StandardEngine.startInternal Starting Servlet engine: [Apache Tomcat/10.1.18]
+21-May-2026 09:25:46.554 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deploying web application directory [/workspaces/BookStoreProject/apache-tomcat-10.1.18/webapps/ROOT]
+21-May-2026 09:25:47.073 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deployment of web application directory [/workspaces/BookStoreProject/apache-tomcat-10.1.18/webapps/ROOT] has finished in [514] ms
+21-May-2026 09:25:47.074 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deploying web application directory [/workspaces/BookStoreProject/apache-tomcat-10.1.18/webapps/host-manager]
+21-May-2026 09:25:47.123 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deployment of web application directory [/workspaces/BookStoreProject/apache-tomcat-10.1.18/webapps/host-manager] has finished in [49] ms
+21-May-2026 09:25:47.125 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deploying web application directory [/workspaces/BookStoreProject/apache-tomcat-10.1.18/webapps/examples]
+21-May-2026 09:25:47.457 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deployment of web application directory [/workspaces/BookStoreProject/apache-tomcat-10.1.18/webapps/examples] has finished in [332] ms
+21-May-2026 09:25:47.458 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deploying web application directory [/workspaces/BookStoreProject/apache-tomcat-10.1.18/webapps/docs]
+21-May-2026 09:25:47.498 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deployment of web application directory [/workspaces/BookStoreProject/apache-tomcat-10.1.18/webapps/docs] has finished in [40] ms
+21-May-2026 09:25:47.498 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deploying web application directory [/workspaces/BookStoreProject/apache-tomcat-10.1.18/webapps/manager]
+21-May-2026 09:25:47.524 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deployment of web application directory [/workspaces/BookStoreProject/apache-tomcat-10.1.18/webapps/manager] has finished in [26] ms
+21-May-2026 09:25:47.525 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deploying web application directory [/workspaces/BookStoreProject/apache-tomcat-10.1.18/webapps/BookStore]
+21-May-2026 09:25:47.557 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deployment of web application directory [/workspaces/BookStoreProject/apache-tomcat-10.1.18/webapps/BookStore] has finished in [32] ms
+21-May-2026 09:25:47.561 INFO [main] org.apache.coyote.AbstractProtocol.start Starting ProtocolHandler ["http-nio-8080"]
+21-May-2026 09:25:47.590 INFO [main] org.apache.catalina.startup.Catalina.start Server startup in [1107] milliseconds
+21-May-2026 09:32:47.584 INFO [main] org.apache.catalina.core.StandardServer.await A valid shutdown command was received via the shutdown port. Stopping the Server instance.
+21-May-2026 09:32:47.585 INFO [main] org.apache.coyote.AbstractProtocol.pause Pausing ProtocolHandler ["http-nio-8080"]
+21-May-2026 09:32:47.591 INFO [main] org.apache.catalina.core.StandardService.stopInternal Stopping service [Catalina]
+21-May-2026 09:32:47.617 INFO [main] org.apache.coyote.AbstractProtocol.stop Stopping ProtocolHandler ["http-nio-8080"]
+21-May-2026 09:32:47.632 INFO [main] org.apache.coyote.AbstractProtocol.destroy Destroying ProtocolHandler ["http-nio-8080"]
+21-May-2026 09:32:54.418 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Server version name:   Apache Tomcat/10.1.18
+21-May-2026 09:32:54.426 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Server built:          Jan 5 2024 14:39:40 UTC
+21-May-2026 09:32:54.426 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Server version number: 10.1.18.0
+21-May-2026 09:32:54.427 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log OS Name:               Linux
+21-May-2026 09:32:54.427 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log OS Version:            6.8.0-1044-azure
+21-May-2026 09:32:54.427 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Architecture:          amd64
+21-May-2026 09:32:54.427 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Java Home:             /usr/local/sdkman/candidates/java/25.0.2-ms
+21-May-2026 09:32:54.427 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log JVM Version:           25.0.2+10-LTS
+21-May-2026 09:32:54.427 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log JVM Vendor:            Microsoft
+21-May-2026 09:32:54.427 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log CATALINA_BASE:         /workspaces/BookStoreProject/apache-tomcat-10.1.18
+21-May-2026 09:32:54.428 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log CATALINA_HOME:         /workspaces/BookStoreProject/apache-tomcat-10.1.18
+21-May-2026 09:32:54.437 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Djava.util.logging.config.file=/workspaces/BookStoreProject/apache-tomcat-10.1.18/conf/logging.properties
+21-May-2026 09:32:54.438 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Djava.util.logging.manager=org.apache.juli.ClassLoaderLogManager
+21-May-2026 09:32:54.438 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Djdk.tls.ephemeralDHKeySize=2048
+21-May-2026 09:32:54.438 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Djava.protocol.handler.pkgs=org.apache.catalina.webresources
+21-May-2026 09:32:54.438 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Dorg.apache.catalina.security.SecurityListener.UMASK=0027
+21-May-2026 09:32:54.439 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.base/java.lang=ALL-UNNAMED
+21-May-2026 09:32:54.439 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.base/java.io=ALL-UNNAMED
+21-May-2026 09:32:54.439 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.base/java.util=ALL-UNNAMED
+21-May-2026 09:32:54.439 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.base/java.util.concurrent=ALL-UNNAMED
+21-May-2026 09:32:54.439 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.rmi/sun.rmi.transport=ALL-UNNAMED
+21-May-2026 09:32:54.439 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Dcatalina.base=/workspaces/BookStoreProject/apache-tomcat-10.1.18
+21-May-2026 09:32:54.440 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Dcatalina.home=/workspaces/BookStoreProject/apache-tomcat-10.1.18
+21-May-2026 09:32:54.440 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Djava.io.tmpdir=/workspaces/BookStoreProject/apache-tomcat-10.1.18/temp
+21-May-2026 09:32:54.445 INFO [main] org.apache.catalina.core.AprLifecycleListener.lifecycleEvent The Apache Tomcat Native library which allows using OpenSSL was not found on the java.library.path: [/usr/java/packages/lib:/usr/lib64:/lib64:/lib:/usr/lib]
+21-May-2026 09:32:54.972 INFO [main] org.apache.coyote.AbstractProtocol.init Initializing ProtocolHandler ["http-nio-8080"]
+21-May-2026 09:32:55.016 INFO [main] org.apache.catalina.startup.Catalina.load Server initialization in [832] milliseconds
+21-May-2026 09:32:55.063 INFO [main] org.apache.catalina.core.StandardService.startInternal Starting service [Catalina]
+21-May-2026 09:32:55.064 INFO [main] org.apache.catalina.core.StandardEngine.startInternal Starting Servlet engine: [Apache Tomcat/10.1.18]
+21-May-2026 09:32:55.072 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deploying web application directory [/workspaces/BookStoreProject/apache-tomcat-10.1.18/webapps/ROOT]
+21-May-2026 09:32:55.446 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deployment of web application directory [/workspaces/BookStoreProject/apache-tomcat-10.1.18/webapps/ROOT] has finished in [368] ms
+21-May-2026 09:32:55.447 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deploying web application directory [/workspaces/BookStoreProject/apache-tomcat-10.1.18/webapps/host-manager]
+21-May-2026 09:32:55.490 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deployment of web application directory [/workspaces/BookStoreProject/apache-tomcat-10.1.18/webapps/host-manager] has finished in [43] ms
+21-May-2026 09:32:55.491 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deploying web application directory [/workspaces/BookStoreProject/apache-tomcat-10.1.18/webapps/examples]
+21-May-2026 09:32:55.788 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deployment of web application directory [/workspaces/BookStoreProject/apache-tomcat-10.1.18/webapps/examples] has finished in [297] ms
+21-May-2026 09:32:55.788 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deploying web application directory [/workspaces/BookStoreProject/apache-tomcat-10.1.18/webapps/docs]
+21-May-2026 09:32:55.824 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deployment of web application directory [/workspaces/BookStoreProject/apache-tomcat-10.1.18/webapps/docs] has finished in [36] ms
+21-May-2026 09:32:55.825 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deploying web application directory [/workspaces/BookStoreProject/apache-tomcat-10.1.18/webapps/manager]
+21-May-2026 09:32:55.867 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deployment of web application directory [/workspaces/BookStoreProject/apache-tomcat-10.1.18/webapps/manager] has finished in [42] ms
+21-May-2026 09:32:55.869 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deploying web application directory [/workspaces/BookStoreProject/apache-tomcat-10.1.18/webapps/BookStore]
+21-May-2026 09:32:55.918 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deployment of web application directory [/workspaces/BookStoreProject/apache-tomcat-10.1.18/webapps/BookStore] has finished in [48] ms
+21-May-2026 09:32:55.922 INFO [main] org.apache.coyote.AbstractProtocol.start Starting ProtocolHandler ["http-nio-8080"]
+21-May-2026 09:32:55.958 INFO [main] org.apache.catalina.startup.Catalina.start Server startup in [937] milliseconds
+21-May-2026 09:48:42.853 INFO [main] org.apache.catalina.core.StandardServer.await A valid shutdown command was received via the shutdown port. Stopping the Server instance.
+21-May-2026 09:48:42.855 INFO [main] org.apache.coyote.AbstractProtocol.pause Pausing ProtocolHandler ["http-nio-8080"]
+21-May-2026 09:48:42.864 INFO [main] org.apache.catalina.core.StandardService.stopInternal Stopping service [Catalina]
+21-May-2026 09:48:42.893 INFO [main] org.apache.coyote.AbstractProtocol.stop Stopping ProtocolHandler ["http-nio-8080"]
+21-May-2026 09:48:42.903 INFO [main] org.apache.coyote.AbstractProtocol.destroy Destroying ProtocolHandler ["http-nio-8080"]
+21-May-2026 09:48:53.579 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Server version name:   Apache Tomcat/10.1.18
+21-May-2026 09:48:53.583 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Server built:          Jan 5 2024 14:39:40 UTC
+21-May-2026 09:48:53.583 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Server version number: 10.1.18.0
+21-May-2026 09:48:53.583 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log OS Name:               Linux
+21-May-2026 09:48:53.584 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log OS Version:            6.8.0-1044-azure
+21-May-2026 09:48:53.584 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Architecture:          amd64
+21-May-2026 09:48:53.584 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Java Home:             /usr/local/sdkman/candidates/java/25.0.2-ms
+21-May-2026 09:48:53.584 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log JVM Version:           25.0.2+10-LTS
+21-May-2026 09:48:53.585 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log JVM Vendor:            Microsoft
+21-May-2026 09:48:53.585 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log CATALINA_BASE:         /workspaces/BookStoreProject/apache-tomcat-10.1.18
+21-May-2026 09:48:53.585 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log CATALINA_HOME:         /workspaces/BookStoreProject/apache-tomcat-10.1.18
+21-May-2026 09:48:53.595 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Djava.util.logging.config.file=/workspaces/BookStoreProject/apache-tomcat-10.1.18/conf/logging.properties
+21-May-2026 09:48:53.596 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Djava.util.logging.manager=org.apache.juli.ClassLoaderLogManager
+21-May-2026 09:48:53.596 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Djdk.tls.ephemeralDHKeySize=2048
+21-May-2026 09:48:53.596 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Djava.protocol.handler.pkgs=org.apache.catalina.webresources
+21-May-2026 09:48:53.596 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Dorg.apache.catalina.security.SecurityListener.UMASK=0027
+21-May-2026 09:48:53.596 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.base/java.lang=ALL-UNNAMED
+21-May-2026 09:48:53.596 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.base/java.io=ALL-UNNAMED
+21-May-2026 09:48:53.596 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.base/java.util=ALL-UNNAMED
+21-May-2026 09:48:53.596 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.base/java.util.concurrent=ALL-UNNAMED
+21-May-2026 09:48:53.597 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.rmi/sun.rmi.transport=ALL-UNNAMED
+21-May-2026 09:48:53.597 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Dcatalina.base=/workspaces/BookStoreProject/apache-tomcat-10.1.18
+21-May-2026 09:48:53.597 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Dcatalina.home=/workspaces/BookStoreProject/apache-tomcat-10.1.18
+21-May-2026 09:48:53.598 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Djava.io.tmpdir=/workspaces/BookStoreProject/apache-tomcat-10.1.18/temp
+21-May-2026 09:48:53.604 INFO [main] org.apache.catalina.core.AprLifecycleListener.lifecycleEvent The Apache Tomcat Native library which allows using OpenSSL was not found on the java.library.path: [/usr/java/packages/lib:/usr/lib64:/lib64:/lib:/usr/lib]
+21-May-2026 09:48:54.117 INFO [main] org.apache.coyote.AbstractProtocol.init Initializing ProtocolHandler ["http-nio-8080"]
+21-May-2026 09:48:54.146 INFO [main] org.apache.catalina.startup.Catalina.load Server initialization in [773] milliseconds
+21-May-2026 09:48:54.186 INFO [main] org.apache.catalina.core.StandardService.startInternal Starting service [Catalina]
+21-May-2026 09:48:54.186 INFO [main] org.apache.catalina.core.StandardEngine.startInternal Starting Servlet engine: [Apache Tomcat/10.1.18]
+21-May-2026 09:48:54.195 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deploying web application directory [/workspaces/BookStoreProject/apache-tomcat-10.1.18/webapps/ROOT]
+21-May-2026 09:48:54.668 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deployment of web application directory [/workspaces/BookStoreProject/apache-tomcat-10.1.18/webapps/ROOT] has finished in [469] ms
+21-May-2026 09:48:54.668 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deploying web application directory [/workspaces/BookStoreProject/apache-tomcat-10.1.18/webapps/host-manager]
+21-May-2026 09:48:54.710 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deployment of web application directory [/workspaces/BookStoreProject/apache-tomcat-10.1.18/webapps/host-manager] has finished in [42] ms
+21-May-2026 09:48:54.710 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deploying web application directory [/workspaces/BookStoreProject/apache-tomcat-10.1.18/webapps/examples]
+21-May-2026 09:48:55.022 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deployment of web application directory [/workspaces/BookStoreProject/apache-tomcat-10.1.18/webapps/examples] has finished in [312] ms
+21-May-2026 09:48:55.023 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deploying web application directory [/workspaces/BookStoreProject/apache-tomcat-10.1.18/webapps/docs]
+21-May-2026 09:48:55.098 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deployment of web application directory [/workspaces/BookStoreProject/apache-tomcat-10.1.18/webapps/docs] has finished in [75] ms
+21-May-2026 09:48:55.101 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deploying web application directory [/workspaces/BookStoreProject/apache-tomcat-10.1.18/webapps/manager]
+21-May-2026 09:48:55.152 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deployment of web application directory [/workspaces/BookStoreProject/apache-tomcat-10.1.18/webapps/manager] has finished in [51] ms
+21-May-2026 09:48:55.152 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deploying web application directory [/workspaces/BookStoreProject/apache-tomcat-10.1.18/webapps/BookStore]
+21-May-2026 09:48:55.202 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deployment of web application directory [/workspaces/BookStoreProject/apache-tomcat-10.1.18/webapps/BookStore] has finished in [50] ms
+21-May-2026 09:48:55.209 INFO [main] org.apache.coyote.AbstractProtocol.start Starting ProtocolHandler ["http-nio-8080"]
+21-May-2026 09:48:55.281 INFO [main] org.apache.catalina.startup.Catalina.start Server startup in [1132] milliseconds
